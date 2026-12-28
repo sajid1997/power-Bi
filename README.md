@@ -1,26 +1,25 @@
-# Power BI Projects
+# Power BI Projects and SQL Practice
 
-This repository contains Power BI project files and supporting materials.
+This repository contains a Power BI report, dashboard screenshots, and a SQL Server practice query.
 
-## Project File
+## Power BI Report
 
 - `PIZZA_Sales.pbix` — Power BI report file.
+- `Screenshot 5.png`, `Screenshot4.png`, and `power-bi-dashboard2.png` — report screenshots and visual references.
 
-## Supporting Materials
+Open the PBIX file with Microsoft Power BI Desktop to explore the report pages, visuals, and available filters.
 
-The repository also includes screenshots and a SQL practice file. These materials are kept alongside the Power BI report for reference.
+## SQL Practice
 
-## How to Explore
-
-1. Open `PIZZA_Sales.pbix` in Microsoft Power BI Desktop.
-2. Review the report pages, visuals, and available filters.
-3. Use the screenshots in this repository as visual references.
+- [Departments-Where-All-Salaries-Exceed-50000.sql](./Departments-Where-All-Salaries-Exceed-50000.sql) — uses MIN, COUNT, and a CTE to identify departments where all employee salaries are strictly greater than 50,000.
 
 ## Tools
 
 - Microsoft Power BI Desktop
-- SQL (T-SQL)
+- Microsoft SQL Server / T-SQL
 
 ## Notes
 
-This README describes the files currently present in the repository. Add a short explanation of the dataset, key questions, measures, and dashboard findings after documenting those details in the report.
+The dataset description, report measures, business questions, and dashboard findings should be added after verifying them directly in the PBIX file. No unverified KPI results are claimed here.
+
+**Author:** Sajid Karim
