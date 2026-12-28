@@ -1,17 +1,22 @@
 # Power BI Projects and SQL Practice
 
-This repository contains a Power BI report, dashboard screenshots, and a SQL Server practice query.
+This repository contains a Power BI pizza sales report, dashboard screenshots, and a SQL Server practice query.
 
 ## Power BI Report
 
-- `PIZZA_Sales.pbix` — Power BI report file.
-- `Screenshot 5.png`, `Screenshot4.png`, and `power-bi-dashboard2.png` — report screenshots and visual references.
+- [Pizza Sales Power BI report](./PIZZA_Sales.pbix)
 
-Open the PBIX file with Microsoft Power BI Desktop to explore the report pages, visuals, and available filters.
+### Dashboard Previews
+
+![Dashboard screenshot 1](./Screenshot%205.png)
+
+![Dashboard screenshot 2](./Screenshot4.png)
+
+![Dashboard screenshot 3](./power-bi-dashboard2.png)
 
 ## SQL Practice
 
-- [Departments-Where-All-Salaries-Exceed-50000.sql](./Departments-Where-All-Salaries-Exceed-50000.sql) — uses MIN, COUNT, and a CTE to identify departments where all employee salaries are strictly greater than 50,000.
+- [Departments Where All Salaries Exceed 50,000](./Departments-Where-All-Salaries-Exceed-50000.sql) — uses MIN, COUNT, and a CTE to identify departments where all employee salaries are strictly greater than 50,000.
 
 ## Tools
 
