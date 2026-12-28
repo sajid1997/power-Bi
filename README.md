@@ -1,18 +1,39 @@
-# Power BI Projects and SQL Practice
+# Power BI Portfolio Screenshots and SQL Practice
 
-This repository contains a Power BI pizza sales report, dashboard screenshots, and a SQL Server practice query.
+This repository contains one Power BI report file, several dashboard screenshots, and a SQL Server practice query.
 
-## Power BI Report
+## Available Power BI Report
 
-- [Pizza Sales Power BI report](./PIZZA_Sales.pbix)
+- [Pizza Sales report](./PIZZA_Sales.pbix) — open with Microsoft Power BI Desktop.
+- The Pizza Sales dashboard screenshot is maintained in the dedicated [Pizza Sales repository](https://github.com/sajid1997/Pizza_sales-BI).
 
-### Dashboard Previews
+## Dashboard Screenshot Gallery
 
-![Dashboard screenshot 1](./Screenshot%205.png)
+The following images are separate dashboard screenshots currently stored in this repository. Their corresponding PBIX files are not included here, so use the images as visual portfolio previews rather than editable report files.
 
-![Dashboard screenshot 2](./Screenshot4.png)
+### Portfolio and Projects Dashboard
 
-![Dashboard screenshot 3](./power-bi-dashboard2.png)
+![Portfolio and projects dashboard](./Screenshot%205.png)
+
+Shows project, task, issue, status, health, and progress visuals.
+
+### Palace E-Commerce Sales Dashboard
+
+![Palace E-Commerce dashboard](./Screenshot4.png)
+
+Shows payment mode, product category, customer and state sales, quantity, and monthly profit visuals.
+
+### Opportunity Analysis Dashboard
+
+![Opportunity analysis dashboard](./power-bi-dashboard2.png)
+
+Shows opportunity counts, revenue, partner-driven analysis, opportunity stages, and average revenue visuals.
+
+### Sample Sales Dashboard
+
+![Sample sales dashboard](./power-bi-dashboard.png)
+
+Shows total sales, profit, units sold, countries, products, discount brands, and customer segments.
 
 ## SQL Practice
 
@@ -22,9 +43,5 @@ This repository contains a Power BI pizza sales report, dashboard screenshots, a
 
 - Microsoft Power BI Desktop
 - Microsoft SQL Server / T-SQL
-
-## Notes
-
-The dataset description, report measures, business questions, and dashboard findings should be added after verifying them directly in the PBIX file. No unverified KPI results are claimed here.
 
 **Author:** Sajid Karim
